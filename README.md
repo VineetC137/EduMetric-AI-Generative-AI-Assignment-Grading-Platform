@@ -2,7 +2,7 @@
 
 An AI-powered educational platform for automated assignment grading and student assessment.
 
-**Created by: Vineet Chaudhary**
+**Created by: Vineet Unde**
 
 ## Overview
 
